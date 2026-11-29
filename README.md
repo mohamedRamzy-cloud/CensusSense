@@ -84,7 +84,7 @@ adult-income-ml/
 ### 1. Clone repository
 
 ```bash id="app3"
-git clone https://github.com/YOUR_USERNAME/adult-income-ml.git
+git clone https://github.com/mohamed-ramzyHenash/adult-income-ml.git
 cd adult-income-ml
 ```
 
